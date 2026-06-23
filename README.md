@@ -12,12 +12,6 @@ A simple and interactive Tic Tac Toe game built using [your technology here, e.g
 - Responsive design (if applicable)
 - Simple and clean user interface
 
-## 📸 Screenshot
-
-Add a screenshot of your project here:
-
-![Tic Tac Toe Screenshot](screenshot.png)
-
 ## 🚀 Getting Started
 
 ### Prerequisites
